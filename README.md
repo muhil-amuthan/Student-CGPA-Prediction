@@ -1,5 +1,14 @@
 # Student CGPA Prediction using Linear Regression
 
+> **In one minute:** A small machine-learning project that uses Linear Regression to estimate a student's final CGPA from academic and performance-related input features.
+>
+> **Who this is for:** Beginners learning supervised regression, dataset preparation and model evaluation with scikit-learn.
+>
+> **Quick start:** Review the notebook or Python scripts and dataset included in the repository before running; setup commands depend on the files present.
+>
+> **Explore:** Start with the features and workflow below, then follow the setup instructions before running the project.
+
+
 ## About the Project
 
 This project predicts a student's Final CGPA using Machine Learning.
