@@ -1,5 +1,11 @@
 # Student CGPA Prediction using Linear Regression
 
+## 🔗 Project Links
+
+- **Live Demo:** Not publicly deployed yet. Use the local setup instructions in this README.
+- **Source Code:** [GitHub Repository](https://github.com/muhil-amuthan/Student-CGPA-Prediction)
+- **Portfolio:** [Muhil Amuthan Portfolio](https://muhil-dev.vercel.app)
+
 > **In one minute:** A small machine-learning project that uses Linear Regression to estimate a student's final CGPA from academic and performance-related input features.
 >
 > **Who this is for:** Beginners learning supervised regression, dataset preparation and model evaluation with scikit-learn.
