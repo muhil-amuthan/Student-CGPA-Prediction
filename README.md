@@ -1,52 +1,35 @@
-# Student CGPA Prediction using Linear Regression
+# Student CGPA prediction with linear regression
 
-## 🔗 Project Links
+This small Python exercise fits a linear regression model to eight example student records. It shows how to separate training and test rows, compare predictions with known outcomes and inspect fitted coefficients.
 
-- **Live Demo:** Not publicly deployed yet. Use the local setup instructions in this README.
-- **Source Code:** [GitHub Repository](https://github.com/muhil-amuthan/Student-CGPA-Prediction)
-- **Portfolio:** [Muhil Amuthan Portfolio](https://muhil-dev.vercel.app)
+[Python script](Student-CGPA-Prediction/student_cgpa_prediction.py) · [Dependencies](Student-CGPA-Prediction/requirements.txt)
 
-## 🔗 Project Links
+## Run the example
 
-- **Live Demo:** Not publicly deployed yet. Use the local setup instructions in this README.
-- **Source Code:** [GitHub Repository](https://github.com/muhil-amuthan/Student-CGPA-Prediction)
-- **Portfolio:** [Muhil Amuthan Portfolio](https://muhil-dev.vercel.app)
+The data lives in the script, so you can run it without downloading a CSV. Use Python 3 and a macOS or Linux shell.
 
-> **In one minute:** A small machine-learning project that uses Linear Regression to estimate a student's final CGPA from academic and performance-related input features.
->
-> **Who this is for:** Beginners learning supervised regression, dataset preparation and model evaluation with scikit-learn.
->
-> **Quick start:** Review the notebook or Python scripts and dataset included in the repository before running; setup commands depend on the files present.
->
-> **Explore:** Start with the features and workflow below, then follow the setup instructions before running the project.
+```bash
+git clone https://github.com/muhil-amuthan/Student-CGPA-Prediction.git
+cd Student-CGPA-Prediction/Student-CGPA-Prediction
+python -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+python student_cgpa_prediction.py
+```
 
+The repeated directory name is intentional. Both the script and its requirements file are in the nested project folder.
 
-## About the Project
+## What to look for
 
-This project predicts a student's Final CGPA using Machine Learning.
+The model uses attendance, internal marks, aptitude score and programming score to predict final CGPA. The script reserves two rows for testing with `test_size=0.2` and `random_state=42`.
 
-The prediction is based on:
-- Attendance
-- Internal Marks
-- Aptitude Score
-- Programming Score
+| Console output | Meaning |
+| --- | --- |
+| Actual CGPA | The two held-out values. |
+| Predicted CGPA | The model estimates in the same order. |
+| Mean Squared Error | The average squared difference between the two sets of values. |
+| Feature Importance | The fitted regression coefficients, sorted by value. Their size depends on the units of each input. |
 
-I used the Linear Regression algorithm from Scikit-Learn to build the model.
+Try changing the random seed and running the example again. With only two test rows, a different split can substantially change the error. The exercise is too small to support decisions about individual students.
 
-## Technologies Used
-
-- Python
-- Pandas
-- Scikit-Learn
-
-## How It Works
-
-1. Load the student dataset.
-2. Split the data into training and testing sets.
-3. Train a Linear Regression model.
-4. Predict the CGPA for test students.
-5. Evaluate the model using Mean Squared Error (MSE).
-
-## Author
-
-Muhil Amuthan
+[Muhil Amuthan M](https://github.com/muhil-amuthan) · [Portfolio](https://muhil-dev.vercel.app/)
